@@ -1,15 +1,17 @@
-# ALTHEA website
+# Althea Systems
 
-Ce fichier va contenir toutes la doc du site web
+Site pédagogique HTML, CSS et JavaScript. Aucun achat réel.
 
-### PLAN DU SITE
+## Démarrage
+Ouvrir index.html. Pour un panier partagé entre les pages, utiliser un serveur local : `python3 -m http.server 8000` (Windows : `py -m http.server 8000`), puis http://localhost:8000.
 
-1- Page d'accueil : Page avec tous les liens diu site et le menu de nav
+## Plan
+Accueil, catalogue, produit, panier, inscription et contact.
 
+## Contribution
+Une branche par sujet, commits courts et précis, demande de fusion relue par un camarade.
 
-Cette doc est à destination de toutes les équipes du projet
+## Limites
+Prototype pédagogique : pas de paiement, compte réel, backend, back-office, chatbot ou internationalisation. Produits et prix fictifs.
 
-
-```
-Une page de questions fréquentes est accessible depuis l’accueil.
-```
+Merci

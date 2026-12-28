@@ -33,9 +33,9 @@ function actualiser() {
     supprimer.addEventListener('click',()=>{delete panier[id];enregistrer();actualiser();});
     ligne.append(texte,label,supprimer); zone.append(ligne);
   }
+  // Affichage du total et message si panier vide
   if (!Object.keys(panier).length) zone.textContent='Votre panier est vide.';
-  const frais = AltheaLivraison.fraisLivraison(total);
-  document.querySelector('#panier-total').textContent = `Articles : ${euro(total)}. Livraison : ${euro(frais)}. Total de démonstration : ${euro(total + frais)}`;
+  document.querySelector('#panier-total').textContent = `Total de démonstration : ${euro(total)}`;
 }
 const fiche = document.querySelector('#fiche-nom');
 if (fiche) {
